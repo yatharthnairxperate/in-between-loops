@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); console.log\\(Object.keys\\(l\\).filter\\(k => k.includes\\('Instagram'\\) || k.includes\\('Facebook'\\) || k.includes\\('Social'\\) || k.includes\\('Share'\\)\\).join\\(', '\\)\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=600&q=80\")"
+    ]
+  }
+}
